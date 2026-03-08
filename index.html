@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+}
+
+.ticker-container {
+  width:100%;
+  background:#0B5ED7;
+  color:white;
+  padding:8px 0;
+  overflow:hidden;
+  position:relative;
+  font-size:18px;
+  font-weight:bold;
+}
+
+.ticker-text {
+  display:inline-block;
+  white-space:nowrap;
+  padding-left:100%;
+  animation: scrollText 18s linear infinite;
+}
+
+@keyframes scrollText {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="ticker-container">
+<div class="ticker-text">
+📢 Samagra Shiksha – All MEOs are requested to update School Dashboard Data before 5:00 PM | Self Defense Programme Monitoring – Submit Feedback through Dashboard Link | Anantapur District Monitoring System
+</div>
+</div>
+
+</body>
+</html>
